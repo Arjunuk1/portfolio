@@ -11,7 +11,7 @@ graph endpoint and refreshed daily.
 
 ## Tech stack
 
-- React 18 + TypeScript
+- React 18 + Type Script
 - Vite (build tool / dev server)
 - Plain CSS per component — no Tailwind or UI library, just custom styles
 - [lucide-react](https://lucide.dev) for icons
