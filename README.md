@@ -18,7 +18,7 @@ graph endpoint and refreshed daily.
 
 ---
 
-## Project structure
+## Project structure - 
 
 ```
 src/
