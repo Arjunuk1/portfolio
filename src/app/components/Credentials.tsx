@@ -128,7 +128,7 @@ export function Credentials() {
             </div>
             <div className="cred-row">
               <span className="cred-label">SOLVED</span>
-              <span className="cred-value">170+ problems</span>
+              <span className="cred-value">230+ problems</span>
             </div>
             <div className="cred-row">
               <span className="cred-label">STREAK</span>
