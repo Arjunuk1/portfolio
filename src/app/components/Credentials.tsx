@@ -132,7 +132,7 @@ export function Credentials() {
             </div>
             <div className="cred-row">
               <span className="cred-label">STREAK</span>
-              <span className="cred-value">50 Days Badge · 2026</span>
+              <span className="cred-value">100 Days Badge · 2026</span>
             </div>
             <div className="cred-row">
               <span className="cred-label">FOCUS</span>
